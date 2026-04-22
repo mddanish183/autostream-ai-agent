@@ -1,0 +1,19 @@
+# AutoStream Social-to-Lead Agent — Dependencies
+# Python 3.9+ required
+
+# ── LangChain Core ──────────────────────────────────────────
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-openai>=0.2.0
+
+# ── LangGraph (State Machine) ────────────────────────────────
+langgraph>=0.2.0
+
+# ── OpenAI SDK (for GPT-4o-mini) ─────────────────────────────
+openai>=1.40.0
+
+# ── Environment Variables ─────────────────────────────────────
+python-dotenv>=1.0.0
+
+# ── Optional: For richer terminal output ─────────────────────
+# rich>=13.0.0  # Uncomment for prettier tables/markdown in terminal
