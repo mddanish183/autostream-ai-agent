@@ -23,8 +23,11 @@ pip install -r requirements.txt
 2. Run Ollama:
 ollama run llama3
 
-3. Run project:
-python main.py
+3. Run the app project:
+streamlit run app.py
+
+4. Open browser:
+http://localhost:8501   
 
 ## 👨‍💻 Author
 Md Danish
